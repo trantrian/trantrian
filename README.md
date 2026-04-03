@@ -130,8 +130,8 @@ Personal developer portfolio showcasing Web3 projects with interactive animation
 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/trantrian)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:trantrian@dev.web3)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
-[![Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](#)
+[![Discord](https://discord.gg/D68puMy4))](#)
+[![Twitter](https://x.com/TytranSuis)](#)
 
 </div>
 
